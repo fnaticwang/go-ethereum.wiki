@@ -30,7 +30,7 @@
 > coinContractAddr = "0x0000000000000000000000000000000000000064";
 > coinContract = contractDef.at(coinContractAddr);
 ```
-保证account1和account2账户有一定数量的ETH。
+保证account0和account1账户有一定数量的ETH。
 ```
 > eth.getBalance(eth.accounts[0])
 > eth.getBalance(eth.accounts[1])
